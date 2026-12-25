@@ -4,10 +4,11 @@
 
 > **Исходный код временно закрыт.** В этом репозитории публикуются только готовые сборки в разделе Releases и контрольные суммы.
 
-## Особенности (`v1.0.0-northstar`)
-- Полностью нативный интерфейс на Jetpack Compose без кроссплатформенных прослоек.
-- Управление подписками и серверами, проверка задержки и маршрутизация.
-- Тёплые тональные поверхности, адаптивная палитра и пружинная анимация M3 Expressive.
+## Особенности (`v2.4-northstar`)
+- Полностью нативный интерфейс на Jetpack Compose, Material Design 3 Expressive и Navigation 3.
+- Встроенное Rust-ядро **Monarch Core `v0.4.0`** (XHTTP с XMUX/`downloadSettings`/батчингом `packet-up`, каскады `detour` для VLESS, Hysteria2, WireGuard/AmneziaWG и MASQUE, режим `warp_over_proxy`).
+- Автопроверка туннеля и восстановление при смене сети (`TunnelWatchdog`, обработка handover и Doze).
+- Офлайн-пинг серверов до подключения, генерация WARP через прокси, обновлённый главный экран со звёздным фоном и быстрым меню.
 
 ## Скачать
 Актуальный APK (`arm64-v8a`) и `SHA256SUMS.txt` доступны в разделе [**Releases**](https://github.com/ausl0ser/Northstar/releases/latest).
